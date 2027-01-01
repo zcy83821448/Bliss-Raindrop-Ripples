@@ -48,7 +48,9 @@ Raindrop Ripples edit (unofficial):
 	Package: bliss 2.1.2 Raindrop Ripples (Chocapic13' Shaders edit)
 	Base: Bliss 2.1.2 by X0nk and contributors
 	Base shader: Chocapic13 Shaders by Chocapic13
-	Added feature: redesigned raindrop ripple presentation (baked simulation atlas, depth-aware layers, LOD and density settings)
+	Added features: redesigned raindrop ripples and splashes, pixelated puddle infiltration,
+	wet film / puddle transitions, raindrop wet pixels, and the Bliss Raindrop Injector
 	Added shader code and RainRippleAtlas.png: original to this edit (AI-assisted)
 
 	This is an unofficial modified version and is not endorsed by X0nk or Chocapic13.
+	Released under the MIT License; see LICENSE.md.
